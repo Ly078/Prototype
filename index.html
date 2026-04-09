@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>EduTrack System</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div id="loginPage">
+<h2>EduTrack Login</h2>
+
+<label>Email</label>
+<input type="email" id="email" placeholder="Email">
+
+<label>Password</label>
+<div class="password-container">
+<input type="password" id="password">
+<span class="eye" onclick="togglePassword()">👁</span>
+</div>
+
+<label>User Role</label>
+<select id="role">
+<option value="student">Student</option>
+<option value="instructor">Instructor</option>
+</select>
+
+<button onclick="login()">Login</button>
+<p id="error" style="color:red;"></p>
+</div>
+
+<header id="header">
+<h1>EduTrack LMS</h1>
+</header>
+
+<nav id="sidebar">
+<a href="#" onclick="showPage('dashboard')">Dashboard</a>
+<a href="#" onclick="showPage('courses')">Courses</a>
+<a href="#" onclick="showPage('announcements')">Announcements</a>
+<a href="#" onclick="showPage('assignments')">Assignments</a>
+<a href="#" onclick="showPage('tasks')">Task Tracker</a>
+<a href="#" onclick="showPage('notes')">Self Notes</a>
+<a href="#" onclick="showPage('logs')">Activity Logs</a>
+<a href="#" onclick="logout()">Logout</a>
+</nav>
+
+<main id="mainContent">
+<div class="card" id="contentArea">
+<h2>Welcome</h2>
+</div>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
